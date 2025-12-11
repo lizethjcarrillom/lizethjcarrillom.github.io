@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>DEFINICIONES DE ENTROPÍA</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script> 
+</head>
+<body>
+    <header>
+        <h1>DEFINICIONES ALTERNATIVAS DE ENTROPÍA</h1>
+    </header>
+
+<main>
+    
+    <section>
+        <h2> Entropía como Dispersión de Energía <sup><a id="ref1_link" href="#ref1">[1]</a></sup> </h2>
+        <p>La entropía fue propuesta por Rudolf Clausius (1865) como una magnitud para medir la incapacidad de la energía para realizar trabajo útil en el interior de un sistema. En esta definición clásica, la entropía crece a medida que la energía se dispersa y se vuelve más difícil concentrarla para producir trabajo.</p>
+
+        <h3>Ejemplo Industrial: Turbinas de Vapor</h3>
+        <p>En una turbina de vapor, parte del calor de entrada no puede transformarse en trabajo porque se pierde. Parte de la energía que se "dispersa" en forma de calor hacia el entorno aumenta la entropía. Por eso en las plantas térmicas se busca reducir la dispersión de energía cuando se trabaja con ciclos Rankine regenerativos.</p>
+
+    </section>
+    
+    <hr>
+    
+    <section>
+        <h2> Entropía como Distribución de Microestados <sup><a href="#ref2">[2]</a></sup> </h2>
+        <p> Desde la termodinámica estadística de Boltzmann y Gibbs, la entropía se interpreta como la medida de cuántas formas microscópicas (microestados) pueden organizarse en un sistema manteniendo al mismo tiempo sus propiedades macroscópicas (macroestados).</p>
+        
+        <p>La ecuación de Boltzmann resume esta idea en la siguiente ecuación: </p>
+        <p>$$S = k \ln (\Omega)$$</p>
+    
+        <p>En donde:</p>
+
+<p>
+    <strong>S:</strong> entropía<br>
+    <strong>k:</strong> constante de Boltzmann<br>
+    <strong>Omega:</strong> número de microestados posibles
+</p>
+        <p><strong><em>“Un sistema con más microestados posibles, es un sistema que tiene mayor entropía”.</em></strong></p>
+
+        <h3>Ejemplo Industrial</h3>
+        <blockquote>
+            <p>Dentro de una cámara de combustión, la distribución de las moléculas de los gases calientes describen una enorme cantidad de microestados posibles. Esa alta entropía hace que los gases se expandan rápidamente.</p>
+            <p>En procesos de separación (por ejemplo, destilación, adsorción, etc), se busca reducir el número de microestados posibles para cada componente, generando más orden y disminuyendo la entropía local.</p>
+        </blockquote>
+        </section>
+
+    <hr> 
+    
+    <section>
+        <h2> Entropía como Calidad de la Información <sup><a id="ref3_link" href="#ref3">[3]</a></sup> </h2>
+        
+        <p>La Entropía, en el contexto de la información y los datos, es la métrica fundamental utilizada para medir la calidad de un mensaje o un conjunto de datos, centrándose en su contenido informativo, imprevisibilidad y utilidad.</p>
+        
+        <h3>Definición Fundamental</h3>
+        
+        <p>La entropía <em>(H)</em> es la medida de la incertidumbre promedio o aleatoriedad inherente a una fuente de información.</p>
+        
+        <p>La calidad informativa es inversamente proporcional a la redundancia (predictibilidad) de los datos:</p>
+        
+        <table>
+            <thead>
+                <tr>
+                    <th>Característica</th>
+                    <th>Entropía</th>
+                    <th>Calidad de la Información</th>
+                    <th>Implicación en el Mensaje</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Alta Incertidumbre</td>
+                    <td>Alta Entropía (Máxima)</td>
+                    <td>Alta Calidad. El mensaje es poco redundante.</td>
+                    <td>Cada símbolo o bit transmitido aporta una gran cantidad de información nueva o "sorpresa".</td>
+                </tr>
+                <tr>
+                    <td>Alta Predictibilidad</td>
+                    <td>Baja Entropía (Mínima)</td>
+                    <td>Baja Calidad. El mensaje es muy redundante.</td>
+                    <td>La mayoría de los símbolos son predecibles, aportando poca información nueva al receptor.</td>
+                </tr>
+            </tbody>
+        </table>
+        
+        <h3>La Ecuación</h3>
+        
+        <p>La calidad de la información se cuantifica utilizando la fórmula de la Entropía Discreta, que mide el contenido promedio de información en bits (o nats si se usa el logaritmo natural), basada en las probabilidades de cada posible evento o símbolo (p<em>i</em>):</p>
+        
+        <p>$$H = - \sum_{i=1}^{n} p_i \log_2(p_i)$$</p>
+        
+        <h3>Ejemplo Aplicable: Evaluación de Datos en Machine Learning</h3>
+
+        <h4>Contexto:</h4>
+        <p>Se busca construir un modelo predictivo, como un Árbol de Decisión. El objetivo es encontrar la característica que tenga la mayor "calidad" para clasificar o separar los datos de manera efectiva.</p>
+        
+        <h4>Aplicación de la Entropía <em>(H)</em>:</h4>
+        <p>La calidad de una característica se mide por la Ganancia de Información, que se calcula a partir de la reducción de la entropía que se logra al usar esa característica para dividir los datos.</p>
+        
+        <blockquote>
+            <h5>Característica de Baja Calidad (Baja Entropía):</h5>
+            <p>Escenario: Una característica binaria (p. ej., "¿Es cliente Platinum?") tiene resultados muy sesgados: el 95% de los datos son "Sí" y el 5% son "No".</p>
+            <p>Resultado: La entropía es baja porque hay muy poca incertidumbre. Es altamente predecible. Esta característica tiene baja calidad porque no ayuda a separar o clasificar de manera útil.</p>
+        </blockquote>
+        
+        <blockquote>
+            <h5>Característica de Alta Calidad (Alta Entropía):</h5>
+            <p>Escenario: Una característica tiene resultados balanceados: el 50% de los datos son "Sí" y el 50% son "No".</p>
+            <p>Resultado: La entropía es máxima porque la incertidumbre es total. Esta característica es de alta calidad porque, al ser totalmente impredecible inicialmente, ofrece el mayor potencial para reducir la incertidumbre (máxima Ganancia de Información) cuando se utiliza para dividir el conjunto de datos.</p>
+        </blockquote>
+    </section>
+    
+    <hr> 
+    
+    <section>
+        <h2> Entropía de Entrelazamiento (Mecánica Cuántica)<sup><a id="ref4_link" href="#ref4">[4]</a>, <a href="#ref5">[5]</a>, <a href="#ref6">[6]</a></sup></h2>
+        
+        <p>La entropía de entrelazamiento es una herramienta fundamental que nos permite medir un tipo muy especial de conexión entre partes de un sistema cuántico, una conexión que no tiene un equivalente en el mundo clásico. Entendiéndolo así, como establecer un número para saber qué tan *entrelazadas* están dos partes de algo.</p>
+        
+        <h3>El Sistema Entrelazado A y B</h3>
+        
+        <p>Imaginemos un sistema cuántico total que podemos dividir en dos partes A y B. Para que A y B estén entrelazadas, significa que su estado combinado es tan íntimo que no podemos describir la parte A por sí sola y la parte B por sí sola. Es decir, el estado completo del sistema no se puede expresar como una simple combinación de “el estado de A” y “el estado de B” por separado. Es ahí donde la entropía de entrelazamiento es el número que nos dice cuánto de este entrelazamiento existe.</p>
+        
+
+        <h3>Pasos para el Cálculo:</h3>
+        
+        <p>Para calcular la Entropía de Entrelazamiento, se siguen los siguientes pasos:</p>
+
+        <ol>
+    <li>
+        <h4>Matriz de densidad global (\(\rho\)):</h4> 
+        <p>Primero, necesitamos una descripción completa del estado de todo el sistema, más conocido como la matriz de densidad (\(\rho\)).</p>
+    </li>
+    <li>
+        <h4>Matriz de densidad reducida (\(\rho_A\)):</h4>
+        <p>Para entender la conexión entre A y B, debemos ignorar la parte B del sistema y quedarnos solo con la descripción de la parte A. Esto se logra con la “traza parcial” A  (\(\rho_A\))  .</p>
+    </li>
+    <li>
+        <h4>Entropía de von Neumann (\(S\)):</h4>
+        <p>Con esta descripción de la parte A (\(\rho_A\)), calculamos su entropía de von Neumann. Este valor, es precisamente la entropía de entrelazamiento.</p>
+        <p>$$S(\rho_A) = - \text{Tr}(\rho_A \ln \rho_A)$$</p>
+    </li>
+</ol>
+        
+        <dl>
+            <dt>$$S_A$$</dt>
+            <dd>Entropía de entrelazamiento</dd>
+            
+            <dt>Tr</dt>
+            <dd>Traza (operación matemática)</dd>
+            
+            <dt>$$\rho_A$$</dt>
+            <dd>Matriz de densidad reducida</dd>
+            
+            <dt>$$\log(\rho_A)$$</dt>
+            <dd>Logaritmo de la matriz de densidad reducida</dd>
+        </dl>
+
+        <h3>¿Qué nos dice el valor de \(S_A\)</h3>
+        
+        <ul>
+            <li><strong>Si \(S_A\)= 0:</strong> Significa que A y B no están entrelazadas. Son completamente independientes.</li>
+            <li><strong>Si \(S_A\)\(\neq\) 0:</strong> Entonces A y B sí están entrelazadas. Un valor más alto de \(S_A\) indica que el entrelazamiento es más fuerte.</li>
+        </ul>
+        
+        <p>Un aspecto importante es que si la entropía de entrelazamiento de A es exactamente igual a la de B \(S_A\)=\(S_B\), la entropía de entrelazamiento es una medida excelente y directa de entrelazamiento.</p>
+
+        <h3>Ejemplo Aplicable: Equilibrio Fases Líquido-Vapor</h3>
+        
+        <p>Imaginemos un proceso de separación o reacción que ocurre en un reactor a presión y temperatura constantes. Encontramos la conexión entre la composición de fase líquida (A) y la fase vapor (B) de una misma mezcla química.</p>
+        
+        <blockquote>
+            <p>El sistema total se divide naturalmente en dos subsistemas que interactúan constantemente: el líquido en el fondo y el vapor en el espacio de cabeza. Cuando el sistema alcanza el equilibrio termodinámico, se establece una conexión fundamental: la composición de la fase líquida queda íntimamente ligada a la composición de la fase de vapor, de modo que la una no puede existir sin la otra en un estado de desequilibrio. Esto se le conoce como estado de entrelazamiento.</p>
+        </blockquote>
+        
+
+        <p>Es decir, si la fábrica logra un equilibrio perfecto y estable, la entropía de entrelazamiento será alta (cercana \(S_A\) = 1). Un valor alto significa que la información local sobre el líquido es incierta al principio, no porque el sistema sea caótico, sino precisamente porque está fuertemente conectado al vapor.</p>
+        
+        <p>Por otro lado, si la entropía de entrelazamiento da cero, el sistema está fuera de equilibrio; las fases son separables. En este caso, se puede medir la composición del líquido (A), pero esa información no le dirá absolutamente nada sobre la composición de vapor (B). Esto podría indicar un fallo en la operación, como un mezclado deficiente, o que las condiciones de temperatura y presión no son las adecuadas para que se establezca la coordinación entre fases. Un valor de \(S_A\) = 0 es la señal de que el reactor no ha logrado la eficiencia termodinámica deseada.</p>
+    </section>
+    
+    <hr> 
+    
+    <section>
+        <h2> Dimensionalidad de la Información (Principios Holográficos)<sup><a id="ref7_link" href="#ref7">[7]</a><a id="ref10_link" href="#ref10">[10]</a></sup></h2>
+        
+        <p>Tradicionalmente, la entropía es entendida como una medida del desorden, la aleatoriedad o la falta de información estructurada en un sistema. Sin embargo, al entrelazar esta perspectiva con conceptos avanzados de la física teórica como el Principio Holográfico, la entropía revela una faceta aún más intrigante: no solo cuantifica la cantidad de información, sino que también habla sobre la dimensionalidad fundamental en la que esa información está inherentemente codificada o contenida. Es decir, la entropía no solo nos dice cuánta información hay, sino también dónde y cómo se organiza esa información en términos de espacio.</p>
+        
+        <h3>Entropía e Información Estructural</h3>
+        
+        <p>El artículo “Información y entropía” establece una base al definir la información como una propiedad física inherente al universo, tan real como la materia y la energía. También propone que todo sistema organizado contiene información, y a mayor organización, mayor su contenido de información y menor su entropía. La entropía, por tanto, se convierte en una medida de la desorganización de la materia y está inversamente relacionada con la información estructural. Un sistema con “cero información“ se acerca a la “entropía infinita”, sugiriendo una total ausencia de organización o estructura.</p>
+        
+        <h3>El Principio Holográfico</h3>
+        
+        <p>Aquí es donde el principio holográfico complementa y expande esta comprensión. Este principio sugiere que la información que describe un volumen tridimensional de espacio puede ser completamente codificada en una superficie bidimensional que lo delimita.</p>
+        
+        <p>Cuando aplicamos esto a la entropía, la implicación es profunda. Si la entropía de un sistema puede ser descrita por las propiedades de su superficie, y no por su volumen interno, esto nos obliga a reconsiderar dónde y cómo “vive” la información fundamental. Es por esto que la entropía se convierte en una huella de la dimensionalidad intrínseca donde esos microestados son realmente almacenados o proyectados. Si la entropía se vincula a un límite de menor dimensión, ello indica que la información constitutiva del sistema no “ocupa” necesariamente todo el volumen que percibimos, sino que podría estar fundamentalmente “aplanada” o concentrada en una superficie.</p>
+        
+        <h3>Ejemplo: Inestabilidad de Bénard</h3>
+        
+        <p>Algo que ocurre en un sistema físico inorgánico, es la inestabilidad de Bénard y representa también un ejemplo en el que la energía se convierte en información.</p>
+        
+        <blockquote>
+            <p>En este fenómeno, cuando se calienta la superficie inferior de una capa líquida horizontal, en lugar de producir un aumento de la desorganización (entropía) por el calor, se forman estructuras altamente organizadas. Millones de moléculas se mueven coherentemente, creando celdas hexagonales de convección de un tamaño característico para transferir el calor. Esto es un caso evidente donde la aplicación de energía resulta en un incremento en la organización del sistema, es decir, una disminución local de la entropía.</p>
+        </blockquote>
+        
+    </section>
+    
+    <hr> 
+    
+    <section>
+        <h2> La Segunda Ley de la Termodinámica<sup><a id="ref9_link" href="#ref9">[9]</a>,<a id="ref8_link" href="#ref8">[8]</a></sup></h2>
+        
+        <p>La segunda ley de la termodinámica establece que es imposible construir una máquina térmica que operando en un ciclo completo produzca trabajo neto sin intercambiar calor o sin generar un aumento de entropía. En otras palabras, ninguna máquina puede convertir toda la energía térmica en trabajo.</p>
+        
+        <h3>Cambio de Entropía en un Sistema Cerrado</h3>
+
+        <p>El cambio de entropía en un sistema cerrado se expresa como:</p>
+        <p>$$\Delta S \ge \int \frac{\delta Q}{T}$$</p>
+        
+
+        <p>La entropía de un sistema no necesita ser constante. Durante un proceso, es posible que algunas partes del sistema disminuyan su entropía, mientras que otras la aumenten. El cambio de entropía de un sistema aislado más grande se denomina Universo Delta (<em>univ</em>), y este es la suma de la entropía del Sistema Delta (<em>sis</em>) y el cambio de sus Alrededores (<em>alr</em>).</p>
+        
+        <h3>El Cambio Total de Entropía (Delta) :</h3>
+
+        <p>El cambio total de entropía se expresa como:</p>
+        <p>$$\Delta S_{univ} = \Delta S_{sis} + \Delta S_{alr}$$</p>
+        
+        <p>En un sistema cerrado donde no existen transferencias de masa, la segunda ley implica que:</p>
+        <p>$$\Delta S_{univ} = \Delta S_{sis} + \Delta S_{alr} \ge 0$$</p>
+
+        <h3>Implicaciones de la Segunda Ley</h3>
+
+        <p>Esto quiere decir que:</p>
+        
+        <ul>
+            <li><strong>Para Procesos Irreversibles (Reales):</strong> Utilizamos la desigualdad:
+                $$\Delta S_{univ} > 0$$</li>
+            <li><strong>Para Procesos Reversibles (Ideales):</strong> Utilizamos la igualdad:
+                $$\Delta S_{univ} = 0$$</li>
+        </ul>
+        
+        <p>En la naturaleza la mayoría de procesos son irreversibles, por lo que el cambio de la entropía tiende a ser positivo.</p>
+        
+        <h3>Ejemplos Aplicables</h3>
+        
+        <blockquote>
+            <p><strong>Transferencia de Calor:</strong> Al colocar una cuchara de metal fría en una taza con agua caliente, el calor fluye del agua a la cuchara. Esto ocurre porque esta ley impide que el calor fluya de menor a mayor temperatura, lo que hace que aumente la entropía en el sistema.</p>
+        </blockquote>
+        
+        
+        <blockquote>
+            <p><strong>Eficiencia de Máquinas:</strong> Cuando se usa un dispositivo electrónico, parte de la energía se convierte en trabajo, mientras que otra parte se pierde como calor. Esto demuestra que ninguna máquina funciona con un 100% de eficiencia.</p>
+        </blockquote>
+        
+        <blockquote>
+            <p><strong>Fricción Vehicular:</strong> Al conducir un vehículo, las llantas se calientan por fricción. Esto hace que el aire caliente se expanda y aumente su volumen. Esto sucede porque el calor se dispersa y la energía se distribuye, aumentando la entropía.</p>
+        </blockquote>
+    </section>
+   <hr>
+    <section>
+        <h2 id="references">Referencias</h2>
+        <ol>
+            <li id="ref1">Moran, M. J., & Shapiro, H. N. *Fundamentals of Engineering Thermodynamics*. Wiley. (Cap. 7, “Entropy: A Measure of Energy Dispersion”). <a href="#ref1_link">↑</a></li>
+            <li id="ref2">Atkins, P., & de Paula, J. *Physical Chemistry*. Oxford University Press. (Cap. 20: “Entropy and the Second Law”). <a href="#ref2_link">↑</a></li>
+            <li id="ref3">Shannon, C. E., & Weaver, W. (1949). *The Mathematical Theory of Communication*. University of Illinois Press. (pag. 13-14). <a href="#ref3_link">↑</a></li>
+            <li id="ref4">LibreTexts. (s.f.). 3.07: Entanglement Entropy. *LibreTexts Physics*. Recuperado de https://phys.libretexts.org/Bookshelves/Quantum_Mechanics/Quantum_Mechanics_III_ (Chong)/03%3A_Quantum_Entanglement/3.07%3A_Entanglement_Entropy. <a href="#ref4_link">↑</a></li>
+            <li id="ref5">Pereyra Grau, M. A. (2022). Entrelazamiento cuántico y la paradoja de la información. Universidad de Buenos Aires, Facultad de Ciencias Exactas y Naturales (pag 35). Recuperado de https://bibliotecadigital.exactas.uba.ar/download/seminario/seminario_nFIS000146_PereyraGrau.pdf. <a href="#ref5_link">↑</a></li>
+            <li id="ref6">Termodinámica y Control en Ingeniería Química II. (2018, 10 de mayo). *Equilibrio líquido-vapor* [Video]. YouTube. https://www.youtube.com/watch?v=VCQsObO_fN4. <a href="#ref6_link">↑</a></li>
+            <li id="ref7">Las Gafas del Hubble. (s.f.). Entropía y el principio holográfico. Recuperado de https://lasgafasdelhubble.com/entropia-y-el-principio-holografico/. <a href="#ref7_link">↑</a></li>
+            <li id="ref8">Peralta García, C. I., González Sierra, H., & Avendaño Rodríguez, Á. E. (2002). *Fundamentos de termodinámica* (1a ed.) (pág. 252-254). Universidad Surcolombiana. <a href="#ref8_link">↑</a></li>
+            <li id="ref9">Majana Coneo, L. F. (2005). *Fundamentos de termodinámica: (notas de clases), parte I* (pág. 9-11). Universidad Tecnológica de Bolívar. <a href="#ref9_link">↑</a></li>
+             <li id="ref10">Stonier, T. (2007). Información y entropía (L. C. A. Gutiérrez-Negrín, Trad. y Extr.). Geotermia, 20(1), (pág 5,7,9). https://biblat.unam.mx/hevila/Geotermia/2007/vol20/no1/7.pdf <a href="#ref10_link">↑</a></li>
+
+
+        </ol>
+    </section>
+</main>
+</body>
+</html>

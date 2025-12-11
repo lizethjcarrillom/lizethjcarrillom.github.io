@@ -1,0 +1,151 @@
+
+:root {
+    
+    --color-fondo: #FAF0E6; /* Amarillo crema */
+    --color-principal: #800000; /* Rojo Vino */
+    --color-borde: #A0907C; /* Gris-crema para bordes (limpio) */
+    --color-fondo-bloque: #F5E9DD; /* Crema ligeramente más oscuro para bloques */
+}
+
+body {
+    background-color: var(--color-fondo);
+    color: #202020; /* Texto casi negro (más legible que el rojo vino para párrafos largos) */
+    font-family: Georgia, serif; /* Fuente con serifa, más formal y legible (como Wikipedia) */
+    line-height: 1.6;
+    padding: 20px;
+    margin: 0;
+}
+
+/* El contenido principal (el contenedor) */
+main {
+    max-width: 900px;
+    margin: 0 auto; /* Centra el bloque de contenido */
+    padding: 20px;
+    background-color: white; /* Da un contraste limpio para el área de lectura */
+    border: 1px solid var(--color-borde); /* Borde sutil al estilo de Wikipedia */
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1); /* Sombra suave */
+}
+h1 {
+    color: var(--color-principal);
+    text-align: center; 
+    border-bottom: 2px solid var(--color-principal);
+    padding-bottom: 8px;
+    margin-top: 0;
+    font-size: 2em;
+}
+h2 {
+    color: #400000; /* Tono de vino más oscuro para la jerarquía */
+    border-bottom: 1px solid #CCC; /* Línea de división suave (estilo Wikipedia) */
+    padding-bottom: 5px;
+    margin-top: 30px;
+    text-align: left;
+}
+
+/* Subtítulos */
+h3, h4, h5 {
+    color: #400000;
+    text-align: left;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+p {
+    text-align: justify; 
+    padding: 0;
+    margin: 1em 0;
+}
+hr {
+    border: none;
+    border-top: 1px solid var(--color-borde);
+    margin: 30px 0;
+    width: 100%;
+}
+section h2:has( ~ p) + p {
+    font-size: 0.9em;
+    padding: 10px;
+    border-left: 5px solid var(--color-principal);
+    background-color: var(--color-fondo-bloque);
+    text-align: left;
+    margin-left: 0;
+}
+footer {
+    padding: 10px 0;
+    font-size: 0.8em;
+    color: #666;
+    text-align: center;
+    border-top: 1px solid #DDD;
+    margin-top: 40px;
+}
+blockquote {
+    background-color: #FAFAFA; 
+    border-left: 5px solid var(--color-principal); 
+    padding: 10px 15px;
+    margin: 20px 0;
+}
+blockquote h5 {
+    color: var(--color-principal);
+    margin-top: 0;
+    margin-bottom: 5px;
+    font-size: 1.1em;
+    text-align: left; 
+}
+blockquote p {
+    text-align: left; 
+    padding: 0;
+    margin: 5px 0;
+}
+ul, ol {
+    margin: 1em 0;
+    padding-left: 40px;
+    line-height: 1.8;
+}
+ul li strong {
+    color: var(--color-principal); 
+}
+table {
+    width: 100%;
+    border-collapse: collapse; 
+    margin: 20px 0;
+    font-size: 0.9em;
+    text-align: left; 
+}
+thead th {
+    background-color: #EFEFEF; 
+    border: 1px solid #AAA;
+    padding: 8px;
+    font-weight: bold;
+    color: #404040;
+}
+tbody td {
+    border: 1px solid #CCC;
+    padding: 8px;
+    vertical-align: top;
+}
+tbody tr:nth-child(even) {
+    background-color: #F8F8F8;
+}
+dl {
+    margin: 20px 0;
+    padding: 10px;
+    border: 1px solid var(--color-borde); 
+    background-color: var(--color-fondo-bloque); 
+dt {
+    display: inline;
+    font-weight: bold;
+}
+dt::after {
+    content: ": "; 
+}
+dd {
+    display: inline;
+    margin-left: 0;
+}
+dd::after {
+    content: "\A"; 
+    white-space: pre; 
+}
+.MathJax_Display {
+    margin: 1em 0 !important;
+}
+sup {
+    font-size: 0.7em;  
+}
